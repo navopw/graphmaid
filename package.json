@@ -11,7 +11,7 @@
   "dependencies": {
     "@monaco-editor/react": "^4.7.0",
     "html2canvas": "^1.4.1",
-    "mermaid": "^11.17.2",
+    "mermaid": "^12.4.0",
     "monaco-mermaid": "^1.1.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
