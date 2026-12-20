@@ -24,7 +24,7 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 ## Code Style
 
 - **TypeScript strict mode** is enabled — no `any` types or unused variables
-- **ESLint** enforces React hooks rules; run `npm run lint` to check
+- **oxlint** enforces React hooks rules; run `npm run lint` to check
 - Keep components small and focused; follow the existing file layout in `src/`
 - No test runner is configured — manual browser testing is sufficient
 
