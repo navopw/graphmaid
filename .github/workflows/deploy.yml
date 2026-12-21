@@ -1,8 +1,7 @@
 name: Deploy to GitHub Pages
 
+# Started by hand only, so nothing goes live without a decision.
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:
